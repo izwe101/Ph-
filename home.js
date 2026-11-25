@@ -29,11 +29,11 @@ function typeMessage(element, text, callback) {
 
 typeMessage(
     introText,
-    "Kaiden IS A BITCH",
+    "welcome.....",
     () => {
         typeMessage(
             projectHeading,
-            "FUCK U KAIDENN "
+            "a few frontend projs "
         );
     }
 );
